@@ -1,0 +1,150 @@
+############################################
+# ATMLOG PROJECT - GLOBAL GITIGNORE
+# Backend (PHP), Frontend (JS), Tools, IDE
+############################################
+
+###############
+# SYSTEM FILES
+###############
+.DS_Store
+Thumbs.db
+desktop.ini
+
+###############
+# LOG FILES
+###############
+*.log
+*.tmp
+*.lock
+logs/
+core/logs/
+
+#################
+# PHP / COMPOSER
+#################
+vendor/
+core/vendor/
+apps/**/vendor/
+composer.lock
+
+# Cache
+cache/
+tmp/
+*.cache
+
+###############
+# NODE / FRONT
+###############
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Build outputs
+dist/
+build/
+.eslintcache
+
+#########################
+# ENVIRONMENT VARIABLES
+#########################
+.env
+.env.local
+.env.*.local
+
+# ATMLOG config
+core/config/env.php
+core/config/*.secret.php
+
+#########################
+# DOCKER (if used later)
+#########################
+docker-compose.override.yml
+docker-compose.local.yml
+*.pid
+
+########################
+# IDE / EDITORS
+########################
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+#############################
+# OPERATING SYSTEM METADATA
+#############################
+$RECYCLE.BIN/
+*.lnk
+
+########################
+# DATABASE / EXPORTS
+########################
+*.sql
+*.sql.gz
+*.dump
+
+########################
+# IMAGES (TEMPORARY)
+########################
+*.psd
+*.ai
+*.sketch
+*.xcf
+
+########################
+# ATMLOG OLD PROJECTS
+########################
+_old/atmcommerce-tracking-admin/*
+_old/atmcommerce-livreur/*
+_old/atmcommerce-public/*
+_old/*
+
+#########################################
+# DOLIBARR SPECIFIC DIRECTORIES TO IGNORE
+#########################################
+dolibarr/documents/
+dolibarr/conf/conf.php     # Sensitive Dolibarr config file
+dolibarr/htdocs/custom/*   # Custom modules not needed in repo (optional)
+
+#########################################
+# REACT / REACT NATIVE (future apps)
+#########################################
+*.keystore
+*.jks
+*.p8
+*.pem
+*.der
+*.mobileprovision
+*.ipa
+*.apk
+*.aab
+
+# Metro / React cache
+.expo/
+.expo-shared/
+.expo-extensions/
+.expo-dev/
+*.expo
+*.expo-shared
+
+# Bundler cache
+.cache/
+metro-cache/
+
+#########################################
+# TEMP FILES
+#########################################
+*~
+*.bak
+*.old
+*.orig
+*.tmp
+*.temp
+
+# Shipments photos temporary
+uploads/tmp/
+uploads/cache/
