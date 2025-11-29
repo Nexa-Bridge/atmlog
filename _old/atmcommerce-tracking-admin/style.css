@@ -1,0 +1,367 @@
+/* ===========================
+   BASE GÉNÉRALE
+=========================== */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f4f5f7;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: #222;
+    color: #fff;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+header .user-info {
+    font-size: 12px;
+    color: #ddd;
+    margin-right: 10px;
+}
+
+header .btn {
+    margin-left: 5px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 25px auto;
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.06);
+}
+
+/* ===========================
+   BOUTONS
+=========================== */
+.btn {
+    display: inline-block;
+    padding: 7px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    color: #fff;
+    background: #007bff;
+}
+
+.btn:hover {
+    opacity: .9;
+}
+
+.btn-secondary {
+    background: #6c757d;
+}
+
+.btn-danger {
+    background: #dc3545;
+}
+
+.btn-sm {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+/* ===========================
+   TABLEAU
+=========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 10px 8px;
+    border: none;
+}
+
+th {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+/* Colonnes destinataire plus compactes */
+td:nth-child(3),
+td:nth-child(4),
+td:nth-child(5),
+td:nth-child(6) {
+    font-size: 13px;
+    color: #444;
+}
+
+/* Ligne alternée */
+tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* ===========================
+   FILTRES
+=========================== */
+.filters-form {
+    margin-bottom: 10px;
+}
+
+.filter-row th {
+    background: #f1f3f5;
+    padding: 6px 4px;
+}
+
+.filter-input,
+.filter-select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 4px 6px;
+    font-size: 12px;
+}
+
+/* ===========================
+   BADGES STATUT / ÉTAT
+=========================== */
+
+/* Badges de statut ultra-minimalistes */
+.badge {
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Codes couleur statuts */
+.badge-new      { background: #e2e3e5; color: #333; }
+.badge-prep     { background: #fff3cd; color: #856404; }
+.badge-liv      { background: #bee5eb; color: #0c5460; }
+.badge-relay    { background: #d1ecf1; color: #0c5460; }
+.badge-done     { background: #d4edda; color: #155724; }
+
+/* Badges état */
+.etat-badge {
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    color: #fff;
+}
+
+.etat-nontraite {
+    background: #6c757d;
+}
+
+.etat-encours {
+    background: #17a2b8;
+}
+
+.etat-terminee {
+    background: #28a745;
+}
+
+/* ===========================
+   TIMELINE / HISTORIQUE
+=========================== */
+.timeline {
+    border-left: 2px solid #ddd;
+    padding-left: 15px;
+    margin-left: 10px;
+}
+
+.timeline-item {
+    margin-bottom: 12px;
+}
+
+.timeline-item time {
+    font-size: 12px;
+    color: #666;
+}
+
+.timeline-item .label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* ===========================
+   PHOTOS
+=========================== */
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.photos img {
+    max-width: 180px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* ===========================
+   FORMULAIRES
+=========================== */
+label {
+    margin-top: 8px;
+    font-size: 13px;
+    display: block;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 7px 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 70px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+    header h1 {
+        font-size: 16px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
+
+/* ===========================
+   SECURE BLOCK (QR + BARCODE)
+=========================== */
+.secure-block {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 10px 12px;
+    border: 1px dashed #ced4da;
+}
+
+.secure-block p {
+    margin-bottom: 4px;
+}
+
+/* ===========================
+   ÉTIQUETTE D'EXPÉDITION
+   (A4 / 4 ~ 100x150mm)
+=========================== */
+.label-preview-wrapper {
+    overflow: auto;
+}
+
+.shipping-label {
+    width: 100mm;      /* ≈ 10 cm */
+    height: 150mm;     /* ≈ 15 cm */
+    padding: 8mm;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 0 0.2rem rgba(0,0,0,0.15);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    box-sizing: border-box;
+}
+
+.shipping-label * {
+    line-height: 1.2;
+}
+
+/* ===========================
+   IMPRESSION
+   - n'imprimer que le ticket
+=========================== */
+@media print {
+    @page {
+        margin: 5mm;
+    }
+
+    body {
+        background: #fff !important;
+    }
+
+    /* Cacher tous les éléments inutiles */
+    header,
+    .navbar,
+    .btn,
+    .alert,
+    .signature-toolbar,
+    .card:not(.print-label-card),
+    .label-header-text,
+    .label-footer-text {
+        display: none !important;
+    }
+
+    .container {
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        max-width: 100% !important;
+    }
+
+    .print-label-card,
+    .print-label-card .card-body {
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    /* POSITIONNER EN HAUT À GAUCHE */
+    .label-preview-wrapper {
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    .shipping-label {
+        margin: 0 !important;              /* collé en haut */
+        position: absolute !important;     /* forcé en haut */
+        top: 0 !important;                 /* 0mm */
+        left: 0 !important;                /* 0mm */
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+
+
+    /* ===========================
+   BADGES LIVREUR
+    =========================== */
+    .badge-livreur {
+        display: inline-block;
+        padding: 3px 8px;
+        background: #0d6efd;
+        color: #fff;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .badge-livreur-none {
+        background: #6c757d !important;
+        color: #fff;
+    }
+
+}
