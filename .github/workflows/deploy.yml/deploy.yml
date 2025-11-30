@@ -1,0 +1,24 @@
+name: Deploy to OVH FTP
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  web-deploy:
+    name: 🎉 Deploy to OVH
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Upload to OVH via FTP
+      uses: SamKirkland/FTP-Deploy-Action@4.3.3
+      with:
+        server: ${{ ftp.cluster128.hosting.ovh.net }}
+        username: ${{ atmcomx }}
+        password: ${{ Atmcom2025 }}
+        local-dir: ./
+        server-dir: /atmlog/
